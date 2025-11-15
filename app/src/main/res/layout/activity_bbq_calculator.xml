@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/farm_cream"
+    android:fitsSystemWindows="true"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/background_gradient_primary"
+            android:padding="24dp"
+            android:gravity="center_vertical">
+
+            <Button
+                android:id="@+id/buttonBack"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:text="←"
+                android:textSize="24sp"
+                android:textColor="@color/text_primary"
+                android:background="@drawable/button_secondary" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🧮 BBQ Calculator"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_primary" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Calculate portions &amp; cooking times"
+                    android:textSize="14sp"
+                    android:textColor="@color/text_secondary"
+                    android:layout_marginTop="4dp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Calculator Content -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <!-- Number of Guests -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="👥 Number of Guests"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/hickory_brown"
+                android:layout_marginBottom="12dp" />
+
+            <EditText
+                android:id="@+id/editNumberOfGuests"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter number of guests"
+                android:inputType="number"
+                android:padding="16dp"
+                android:background="@drawable/card_background"
+                android:textColor="@color/hickory_brown"
+                android:textColorHint="@color/text_secondary"
+                android:layout_marginBottom="24dp" />
+
+            <!-- Meat Type Selection -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🍖 Select Meat Type"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/hickory_brown"
+                android:layout_marginBottom="12dp" />
+
+            <RadioGroup
+                android:id="@+id/radioGroupMeatType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp">
+
+                <RadioButton
+                    android:id="@+id/radioBeef"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🥩 Beef (0.5 lbs/person)"
+                    android:textSize="16sp"
+                    android:textColor="@color/hickory_brown"
+                    android:padding="12dp"
+                    android:checked="true" />
+
+                <RadioButton
+                    android:id="@+id/radioPork"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🥓 Pork (0.4 lbs/person)"
+                    android:textSize="16sp"
+                    android:textColor="@color/hickory_brown"
+                    android:padding="12dp" />
+
+                <RadioButton
+                    android:id="@+id/radioChicken"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🍗 Chicken (0.35 lbs/person)"
+                    android:textSize="16sp"
+                    android:textColor="@color/hickory_brown"
+                    android:padding="12dp" />
+
+                <RadioButton
+                    android:id="@+id/radioRibs"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🍖 Ribs (0.6 lbs/person)"
+                    android:textSize="16sp"
+                    android:textColor="@color/hickory_brown"
+                    android:padding="12dp" />
+
+            </RadioGroup>
+
+            <!-- Cooking Temperature -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🌡️ Cooking Temperature (°F)"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/hickory_brown"
+                android:layout_marginBottom="12dp" />
+
+            <EditText
+                android:id="@+id/editTemperature"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter temperature (e.g., 225)"
+                android:inputType="number"
+                android:padding="16dp"
+                android:background="@drawable/card_background"
+                android:textColor="@color/hickory_brown"
+                android:textColorHint="@color/text_secondary"
+                android:layout_marginBottom="24dp" />
+
+            <!-- Calculate Button -->
+            <Button
+                android:id="@+id/buttonCalculate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🔥 CALCULATE"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_primary"
+                android:background="@drawable/button_primary"
+                android:padding="20dp"
+                android:layout_marginBottom="24dp" />
+
+            <!-- Results Card -->
+            <LinearLayout
+                android:id="@+id/layoutResults"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/card_background"
+                android:padding="24dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📋 Results"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/ember_red"
+                    android:layout_marginBottom="16dp" />
+
+                <TextView
+                    android:id="@+id/textTotalMeat"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="16sp"
+                    android:textColor="@color/hickory_brown"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/textCookingTime"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="16sp"
+                    android:textColor="@color/hickory_brown"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/textCharcoal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="16sp"
+                    android:textColor="@color/hickory_brown"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/textWoodChips"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="16sp"
+                    android:textColor="@color/hickory_brown"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/textTips"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="14sp"
+                    android:textColor="@color/ember_red"
+                    android:textStyle="italic"
+                    android:layout_marginTop="8dp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
+

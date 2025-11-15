@@ -1,0 +1,20 @@
+Roostiron BBQpit - Master the Art of BBQ
+
+The ultimate comprehensive application for barbecue enthusiasts. Transform yourself into a BBQ master with tools, recipes, quizzes, and an engaging tycoon game.
+
+BBQ CALCULATOR
+Plan perfect BBQ events with automatic calculations for portions, cooking times, charcoal, and wood chips based on guest count, meat type, and temperature. Get smart tips for optimal results.
+
+COOKBOOK ENCYCLOPEDIA
+Access authentic BBQ recipes in five chapters covering classic favorites like Texas brisket and pulled pork, smoking techniques, rubs and marinades, sides and sauces, and advanced methods. Each recipe includes complete ingredients, step-by-step instructions, cooking times, and serving information.
+
+QUIZ SECTION
+Test your BBQ knowledge with six themed categories and over 60 questions covering fundamentals, smoking techniques, meat temperatures, wood selection, BBQ history, and advanced methods. Detailed explanations help you learn with automatic progress tracking and best scores.
+
+STATISTICS TRACKER
+Monitor your learning with comprehensive statistics showing quiz completions, average scores, and individual performance with visual progress indicators. Unlock achievements as you progress from beginner to BBQ master.
+
+BBQ TYCOON GAME
+Build your BBQ restaurant empire by serving customers, hiring employees for passive income, and purchasing upgrades. Manage smokers, improve reputation, and unlock features with offline earnings and strategic progression.
+
+All features fully functional with professional design optimized for all screen sizes. Perfect for backyard enthusiasts and competition pitmasters. Download Roostiron BBQpit and start your journey to BBQ mastery.

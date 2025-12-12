@@ -66,13 +66,13 @@ dependencies {
     implementation(libs.androidx.constraintlayout)
     
     // HTTP requests
-    implementation("com.squareup.okhttp3:okhttp:4.12.0")
+    implementation(libs.okhttp)
     
     // CustomTabs
     implementation("androidx.browser:browser:1.8.0")
     
     // Coroutines
-    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3")
+    implementation(libs.kotlinx.coroutines.android)
     
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)

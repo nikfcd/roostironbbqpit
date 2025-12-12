@@ -19,7 +19,7 @@ class CountryCodeAdapter(
         
         val countryCode = countryCodes[position]
         val textView = view.findViewById<TextView>(R.id.countryCodeText)
-        textView.text = "${countryCode.code}"
+        textView.text = "${countryCode.flag} ${countryCode.code}"
         
         return view
     }
@@ -30,7 +30,7 @@ class CountryCodeAdapter(
         
         val countryCode = countryCodes[position]
         val textView = view.findViewById<TextView>(R.id.countryCodeText)
-        textView.text = "${countryCode.code}  ${countryCode.name}"
+        textView.text = "${countryCode.flag} ${countryCode.code}  ${countryCode.name}"
         
         return view
     }

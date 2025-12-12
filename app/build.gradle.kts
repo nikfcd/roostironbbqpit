@@ -7,6 +7,7 @@ android {
     namespace = "com.roostironbbqpit.arroobbq"
     compileSdk = 36
 
+
     defaultConfig {
         applicationId = "com.roostironbbqpit.arroobbq"
         minSdk = 24
